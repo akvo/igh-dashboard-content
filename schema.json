@@ -1401,7 +1401,7 @@
   },
   "pipeline_explorer.visual_insights.approved.table.description": {
     "type": "text",
-    "maxLength": 250
+    "maxLength": 300
   },
   "pipeline_explorer.visual_insights.approved.table.empty": {
     "type": "text",
@@ -1461,7 +1461,7 @@
   },
   "pipeline_explorer.visual_insights.candidates.table.description": {
     "type": "text",
-    "maxLength": 250
+    "maxLength": 300
   },
   "pipeline_explorer.visual_insights.candidates.table.empty": {
     "type": "text",
